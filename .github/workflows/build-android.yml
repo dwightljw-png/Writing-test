@@ -24,25 +24,9 @@ jobs:
       - name: Checkout project
         uses: actions/checkout@v4
 
-      - name: Rebuild and verify Writing Test v2.1 HTML
+      - name: Verify packaged Writing Test HTML
         shell: bash
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import hashlib
-          source = Path("app/src/main/assets/chunks")
-          parts = sorted(source.glob("part*.htmlpart"))
-          assert len(parts) == 13, f"Expected 13 parts, got {len(parts)}"
-          content = b"\xef\xbb\xbf" + b"\n".join(p.read_bytes() for p in parts)
-          actual = hashlib.sha256(content).hexdigest()
-          expected = "c245aabc8706e9ec85c16f4795b1f1d06c4dfa077c37be16d5d3034c31d8b79a"
-          assert actual == expected, f"Source SHA-256 mismatch: {actual}"
-          target = Path("app/src/main/assets/writing_test_android.html")
-          target.parent.mkdir(parents=True, exist_ok=True)
-          target.write_bytes(content)
-          print("Verified original Writing Test v2.1 HTML:", len(content), "bytes")
-          PY
-          python3 tools/patch_android_html.py
           python3 - <<'PY'
           from pathlib import Path
           import re, subprocess
@@ -91,12 +75,12 @@ jobs:
         shell: bash
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/Writing_Test_v1_0_0.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/Writing_Test_v3_0_1.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Writing_Test_v1_0_0_APK
-          path: dist/Writing_Test_v1_0_0.apk
+          name: Writing_Test_v3_0_1_APK
+          path: dist/Writing_Test_v3_0_1.apk
           if-no-files-found: error
           retention-days: 30
