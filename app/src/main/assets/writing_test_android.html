@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Writing Test v3.0.2 · 똑똑 받아쓰기</title>
+<title>Writing Test v3.0.5 · 똑똑 받아쓰기</title>
 <style>
 :root{--ink:#27364d;--muted:#697891;--line:#dce5f0;--blue:#4f79e8;--blue2:#eaf0ff;--bg:#f6f8fd;--white:#fff;--green:#1c9272;--greenbg:#e9f8f1;--amber:#ba6f20;--amberbg:#fff4e5;--shadow:0 12px 35px rgba(27,55,99,.075)}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#e9edff 0,transparent 35%),var(--bg);font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--ink);line-height:1.5}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.hidden{display:none!important}.wrap{max-width:1010px;margin:0 auto;padding:22px 18px 45px}header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}.brand{display:flex;align-items:center;gap:12px}.logo{display:grid;place-items:center;width:52px;height:52px;border-radius:18px;background:#e3ebff;font-size:28px}.brand h1{font-size:25px;margin:0;letter-spacing:-.8px}.brand p{font-size:13px;color:var(--muted);margin:1px 0}.tabnav{display:flex;gap:6px;background:white;padding:5px;border:1px solid var(--line);border-radius:18px}.tabnav button{border:0;background:none;color:var(--muted);font-weight:750;padding:11px 16px;border-radius:13px}.tabnav button.active{background:var(--blue2);color:#3156b7}.card{border:1px solid var(--line);background:var(--white);box-shadow:var(--shadow);border-radius:24px;padding:25px}.sectionTitle{font-weight:850;font-size:19px;margin:0 0 7px}.muted{color:var(--muted)}.small{font-size:13px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:15px}.setupGrid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}.formrow{margin:17px 0}.formrow>label{display:block;font-weight:800;margin-bottom:8px}.select,.field{width:100%;border:1px solid #cbd7e8;background:#fff;border-radius:13px;padding:12px 13px;color:var(--ink);outline-color:var(--blue)}.settingsRow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.settingsRow>*{flex:1;min-width:145px}.btn{border:0;border-radius:14px;padding:13px 19px;font-weight:850;transition:transform .12s,background .12s}.btn:active{transform:scale(.98)}.primary{background:var(--blue);color:white}.secondary{background:#ecf1fa;color:#31466d}.soft{background:#fff;border:1px solid var(--line);color:#435571}.success{background:var(--green);color:#fff}.warn{background:var(--amberbg);color:#985515}.btn.big{padding:17px 23px;font-size:18px}.btnrow{display:flex;gap:10px;flex-wrap:wrap}.btnrow>.btn{flex:1}.feature{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #eef1f7}.feature:last-child{border:0}.feature .ico{font-size:25px}.pill{display:inline-flex;align-items:center;background:#edf2ff;color:#4668c2;border-radius:999px;font-size:13px;font-weight:850;padding:6px 11px}.hero{background:linear-gradient(120deg,#fff,#f0f5ff);border:1px solid #e3e9fb;border-radius:20px;padding:19px}.statline{display:flex;justify-content:space-between;gap:8px;align-items:center}.progress{height:11px;background:#e9eef9;border-radius:999px;margin:12px 0 2px;overflow:hidden}.progress>div{height:100%;width:0;background:linear-gradient(90deg,#6a91f5,#70c1cb);transition:width .2s}.prompt{text-align:center;padding:20px 5px}.prompt .ear{font-size:63px;margin:8px 0}.prompt h2{margin:5px 0 10px;font-size:25px}.prompt p{color:var(--muted);margin:0}.preview{font-size:clamp(20px,4vw,32px);font-weight:800;line-height:1.8;word-break:keep-all;background:#f1f5ff;border:1px dashed #b9c9f0;border-radius:18px;padding:20px;margin:15px 0;text-align:center}.audioControls{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:18px 0}.audioControls .btn{min-width:126px}.toolrow{display:flex;gap:9px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:11px}.toggle{display:flex;background:#f1f4fa;border-radius:14px;padding:4px;gap:4px}.toggle button{border:0;background:transparent;color:#66758e;font-weight:800;border-radius:11px;padding:10px 14px}.toggle button.active{background:#fff;color:#3861c3;box-shadow:0 2px 8px #dfe6f3}.paper{position:relative;border-radius:18px;border:2px solid #d1dcf0;overflow:hidden;background:repeating-linear-gradient(to bottom,#fff 0px,#fff 70px,#dce9fa 71px,#fff 73px);height:300px;touch-action:none;user-select:none}.paper canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
@@ -612,7 +612,7 @@ body.cyber #writeArea :is(#checkRow,#gradeActions,#nextActions,#handBatchBar>.bt
 <body>
 <div class="cy-writing-watermark" aria-hidden="true"><div class="cy-writing-logo"></div><span class="cy-writing-caption">DICTATION TRAINING · STUDY &amp; PLAY</span></div>
 <div class="wrap">
-<header><div class="brand"><div class="logo" aria-hidden="true">✍️</div><div><h1><span class="cy-original-title">똑똑 받아쓰기</span><span class="cy-neon-title">C<span class="cy-bad">Y</span>BER WRITING <small>v3.0.2</small></span></h1><p>듣고 · 직접 쓰고 · 오래 기억해요</p></div></div>
+<header><div class="brand"><div class="logo" aria-hidden="true">✍️</div><div><h1><span class="cy-original-title">똑똑 받아쓰기</span><span class="cy-neon-title">C<span class="cy-bad">Y</span>BER WRITING <small>v3.0.5</small></span></h1><p>듣고 · 직접 쓰고 · 오래 기억해요</p></div></div>
 <div class="headerRight"><details id="appOptions"><summary>설정</summary><div class="appOptionsBody"><div class="ocrCompact" aria-label="손글씨 OCR 설정"><input id="geminiKey" class="field ocrKey" type="password" placeholder="Google API 키" autocomplete="off" spellcheck="false" aria-label="Google Gemini API 키" title="개인용 API 키. 저장되지 않으며 손글씨 이미지/PDF가 Google로 전송될 수 있습니다."><label class="ocrSwitch" title="시험 종료 시 손글씨 답안을 한 번에 OCR 인식하고 채점"><input type="checkbox" id="ocrToggle"><span>자동채점</span></label></div>
 <button id="cyberSwitch" type="button" aria-pressed="false" title="CYBER WRITING UI 켜기"><span class="cy-switch-symbol" aria-hidden="true">◢</span><span class="cy-switch-label">CYBER UI</span></button></div></details><nav class="tabnav" aria-label="메뉴"><button id="tabHome" class="active">📖 학습</button><button id="tabRecord">📊 기록</button><button id="tabParent">⚙️ 보호자</button></nav></div></header>
 <main>
@@ -721,7 +721,7 @@ body.cyber #writeArea :is(#checkRow,#gradeActions,#nextActions,#handBatchBar>.bt
 </div></details>
 <details class="uiFold"><summary>👨‍👩‍👧 학생 계정 관리</summary><div class="uiFoldBody"><div class="formrow"><label for="newProfile">아이별 기록 구분하기</label><div class="settingsRow"><input class="field" id="newProfile" maxlength="20" placeholder="예: 첫째"><button id="addProfile" class="btn secondary">추가</button></div></div><button id="deleteProfile" class="btn warn">현재 학생 기록 초기화</button></div></details></article>
 <article class="card"><h2 class="sectionTitle">⚙️ 기타 설정</h2><details class="uiFold"><summary>🔊 음성 설정</summary><div class="uiFoldBody"><div class="formrow"><label for="voiceSelect">한국어 목소리 선택</label><div class="voiceRow"><select id="voiceSelect" class="select" aria-describedby="voiceHelp"><option value="auto">자동 선택 (기기 기본 한국어)</option></select><button id="refreshVoices" class="btn soft" type="button">↻ 목록 새로고침</button></div><p id="voiceHelp" class="voiceHelp" role="status">기기에 사용 가능한 한국어 목소리를 불러옵니다.</p></div><div class="formrow"><label for="voiceRate">읽기 속도 <span id="voiceRateText">0.95배</span></label><input id="voiceRate" type="range" min="0.8" max="1.15" step="0.05" style="width:100%"></div><button id="sampleVoice" class="btn secondary">🔊 선택한 목소리 들어보기</button><p class="notice">어눌하게 들리면 다른 한국어 목소리를 선택하고 0.95~1.0배로 시험해 보세요. 고품질 목소리 추가는 기기 설정에서 할 수 있으며, 이 앱에서 사용 가능한지는 브라우저에 따라 다릅니다.</p></div></details><details class="uiFold"><summary>🔌 Google OCR 연결 확인</summary><div class="uiFoldBody"><p class="small muted">시험 전에 Gemini 3.5 Flash-Lite에 연결할 수 있는지 확인합니다. 실제 손글씨는 전송하지 않으며, 버튼을 누를 때 소량의 API 요청 1회가 발생합니다.</p><button type="button" id="handOcrConnTestParent" class="btn soft">🔌 Google OCR 연결 테스트</button><div id="handOcrConnStatusParent" class="small muted topMargin" role="status" aria-live="polite"></div></div></details><details class="uiFold"><summary>📝 키보드 채점 설정</summary><div class="uiFoldBody"><div class="formrow"><label><input type="checkbox" id="punctuation"> 마지막 문장부호까지 채점하기 (키보드)</label></div></div></details><details class="uiFold"><summary>💾 백업 · 복원</summary><div class="uiFoldBody"><p class="small muted">브라우저 데이터가 지워지거나 다른 태블릿을 쓰면 학습 기록이 사라질 수 있습니다.</p><div class="btnrow"><button id="backupBtn" class="btn secondary">⬇️ JSON 백업</button><button id="restoreBtn" class="btn secondary">⬆️ 백업 복원</button><input id="restoreInput" type="file" accept="application/json,.json" class="hidden"></div></div></details><p id="parentStatus" class="small muted" role="status"></p></article></div></section>
-</main><footer>Writing Test v3.0.2</footer>
+</main><footer>Writing Test v3.0.5</footer>
 </div>
 <script>
 /*!
@@ -1310,17 +1310,27 @@ function suggestedInk(sentence){
  return ink;
 }
 // Positions refer to the original sentence so the printed answer stays intact.
+const REVIEW_SPACE_PAIRS=[
+ [/^귀(?:를)?$/, /^기울/],
+ [/^게으름$/, /^피(?:우|워|웠)/],
+ [/^일$/, /^학년/],
+ [/^잃어버리는$/, /^바람에$/],
+ [/^가라앉고$/, /^말았/],
+ [/^(?:안|못)$/, /^(?:돼|되|됐|먹|가|갔|하|해|했|할|좋|읽|쓰|써|쓴|보|봐|봤|자|잤|오|와|왔)/],
+ [/^(?:할|갈|올|볼|될|줄|풀|쓸|쉴|건널|혼날|[가-힣]+[을울릴낼])$/, /^(?:수(?:가|는|도|를)?|때(?:가|는|도|에|까지)?|것|거예요|텐데)$/],
+ [/^(?:수|수가|수도|수는|수밖에)$/, /^(?:있|없)/],
+ [/^것$/, /^같/],
+ [/^갈지$/, /^몰라/]
+];
 function trickySpaces(sentence){
  const positions=new Set();
- for(const hit of sentence.matchAll(/(\S+)( +)(?=([^ ]+))/g)){
-  if(boundaryReason(hit[1],hit[3],false))positions.add(hit.index+hit[1].length);
+ for(const hit of sentence.matchAll(/(\S+)( +)(?=(\S+))/g)){
+  const left=hit[1],right=hit[3].replace(/[.,!?…]+$/u,'');
+  if((NUMBER_WORD.test(left)&&SPACE_UNITS.test(right))||
+     REVIEW_SPACE_PAIRS.some(([a,b])=>a.test(left)&&b.test(right))){
+   positions.add(hit.index+left.length);
+  }
  }
- const phrases=/것 같|수밖에 없|갈지 몰라/g;
- const patterns=[phrases,...RULES.filter(r=>['such','thing','times','together','poss','an'].includes(r.id)).map(r=>new RegExp(r.re.source,'g'))];
- for(const pattern of patterns)for(const hit of sentence.matchAll(pattern)){
-  for(let i=0;i<hit[0].length;i++)if(hit[0][i]===' ')positions.add(hit.index+i);
- }
- if(!positions.size)for(const gap of sentence.matchAll(/(?<=\S) (?=\S)/g))positions.add(gap.index);
  return positions;
 }
 const traceDrawings=new Map();
@@ -1435,7 +1445,7 @@ function makeTraceBox(sentence,key){
 function drawSheet(){
  const editing=$('sheetPen').getAttribute('aria-pressed')==='true';
  const tracing=$('sheetDialog').dataset.mode==='trace';
- $('sheetHelp').textContent=tracing?'흐린 글씨 위에 손가락이나 펜으로 써 보세요. 빨간 ∨는 띄어 쓸 자리예요.':editing?'글자나 빈칸을 누르면 칠해져요. 다시 누르면 지워져요.':'문장을 누르면 팁이 열려요. 빨간 ∨는 띄어 쓸 자리예요.';
+ $('sheetHelp').textContent=tracing?'흐린 글씨 위에 손가락이나 펜으로 써 보세요. 빨간 ∨는 붙여 쓰기 쉬운 자리예요.':editing?'글자나 빈칸을 누르면 칠해져요. 다시 누르면 지워져요.':'문장을 누르면 팁이 열려요. 빨간 ∨는 붙여 쓰기 쉬운 자리예요.';
  const list=$('sheetLines');
  list.replaceChildren();
  const records=getBank();
@@ -1528,6 +1538,49 @@ function openSentenceSheet(mode){
  window.scrollTo(0,0);
  $('closeSheet').focus({preventScroll:true});
 }
+function fitWorksheetPages(source,css){
+ // Measure using the same paper width, fonts and markup that will be printed.
+ const frame=document.createElement('iframe');
+ frame.style.cssText='position:fixed;left:-10000px;top:0;width:186mm;height:273mm;border:0;visibility:hidden';
+ frame.setAttribute('aria-hidden','true');
+ document.body.append(frame);
+ try{
+  const doc=frame.contentDocument;
+  const styles=css+'section+section{break-before:page}section{display:flow-root}li{min-height:0;padding:2mm 0}';
+  const head='<!doctype html><html lang="ko"><meta charset="utf-8"><title>받아쓰기</title><style>'+styles+'</style>';
+  doc.open();doc.write(head+'<main></main></html>');doc.close();
+  const main=doc.querySelector('main');
+  const rows=Array.from(source.querySelectorAll('li'));
+  // Leave 3 mm for rounding differences between preview and printer.
+  const budget=frame.clientHeight*270/273;
+  let start=0;
+  while(start<rows.length){
+   const section=doc.createElement('section');
+   section.append(source.querySelector('h1').cloneNode(true));
+   const ol=doc.createElement('ol');
+   ol.start=start+1;
+   section.append(ol);main.append(section);
+   const remaining=rows.length-start;
+   const target=Math.ceil(remaining/Math.ceil(remaining/10));
+   section.style.fontSize='21pt';
+   for(let n=0;n<target;n++){
+    const row=rows[start+n].cloneNode(true);ol.append(row);
+    if(section.offsetHeight>budget&&n>0){row.remove();break}
+   }
+   for(const size of [34,32,30,28,26,24,22,21]){
+    section.style.fontSize=size+'pt';
+    if(section.offsetHeight<=budget)break;
+   }
+   const extra=Math.max(0,(budget-section.getBoundingClientRect().height)/ol.children.length);
+   for(const row of ol.children){
+    const height=row.getBoundingClientRect().height;
+    row.style.minHeight=Math.floor(height+extra)+'px';
+   }
+   start+=ol.children.length;
+  }
+  return head+main.outerHTML+'</html>';
+ }finally{frame.remove()}
+}
 $('sheetPrint').addEventListener('click',()=>{
  let page=$('printSentences');
  if(!page){
@@ -1553,8 +1606,8 @@ $('sheetPrint').addEventListener('click',()=>{
   list.append(line);
  }
  page.replaceChildren(title,list);
- const css='@page{size:A4 portrait;margin:12mm}*{box-sizing:border-box}html,body{margin:0;background:white;color:#172233}main{padding:5mm;font:15pt/1.55 sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}h1{font-size:18pt;margin:0 0 4mm}ol{margin:0;padding-left:2em}li{padding:2mm 0;border-bottom:1px solid #ccd1d7;break-inside:avoid;overflow-wrap:anywhere;white-space:pre-wrap}mark{background:#ffe66d}.printSpace{position:relative}.printSpace::after{content:"∨";position:absolute;top:-.65em;left:50%;transform:translateX(-50%);color:#c52828;font-size:.65em}p{font:10pt/1.4 sans-serif;margin:1mm 0}';
- const printable='<!doctype html><html lang="ko"><meta charset="utf-8"><title>받아쓰기</title><style>'+css+'</style><main>'+page.innerHTML+'</main></html>';
+ const css='@page{size:A4 portrait;margin:12mm}*{box-sizing:border-box}html,body{margin:0;background:white;color:#172233}main{padding:0;font:24pt/1.4 sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}h1{font-size:22pt;line-height:1.35;margin:0 0 5mm}ol{margin:0;padding-left:2em}li{min-height:25mm;padding:5mm 0 3mm;border-bottom:1px solid #ccd1d7;break-inside:avoid;overflow-wrap:anywhere;white-space:pre-wrap}mark{background:#ffe66d}.printSpace{position:relative}.printSpace::after{content:"∨";position:absolute;top:-.65em;left:50%;transform:translateX(-50%);color:#c52828;font-size:.65em}p{font:13pt/1.4 sans-serif;margin:1mm 0}';
+ const printable=fitWorksheetPages(page,css);
  if(window.AndroidApp?.printWorksheet){window.AndroidApp.printWorksheet(printable,title.textContent);return}
  let frame=$('worksheetFrame');
  if(frame)frame.remove();
