@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Writing Test v3.0.1 · 똑똑 받아쓰기</title>
+<title>Writing Test v3.0.2 · 똑똑 받아쓰기</title>
 <style>
 :root{--ink:#27364d;--muted:#697891;--line:#dce5f0;--blue:#4f79e8;--blue2:#eaf0ff;--bg:#f6f8fd;--white:#fff;--green:#1c9272;--greenbg:#e9f8f1;--amber:#ba6f20;--amberbg:#fff4e5;--shadow:0 12px 35px rgba(27,55,99,.075)}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#e9edff 0,transparent 35%),var(--bg);font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--ink);line-height:1.5}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.hidden{display:none!important}.wrap{max-width:1010px;margin:0 auto;padding:22px 18px 45px}header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}.brand{display:flex;align-items:center;gap:12px}.logo{display:grid;place-items:center;width:52px;height:52px;border-radius:18px;background:#e3ebff;font-size:28px}.brand h1{font-size:25px;margin:0;letter-spacing:-.8px}.brand p{font-size:13px;color:var(--muted);margin:1px 0}.tabnav{display:flex;gap:6px;background:white;padding:5px;border:1px solid var(--line);border-radius:18px}.tabnav button{border:0;background:none;color:var(--muted);font-weight:750;padding:11px 16px;border-radius:13px}.tabnav button.active{background:var(--blue2);color:#3156b7}.card{border:1px solid var(--line);background:var(--white);box-shadow:var(--shadow);border-radius:24px;padding:25px}.sectionTitle{font-weight:850;font-size:19px;margin:0 0 7px}.muted{color:var(--muted)}.small{font-size:13px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:15px}.setupGrid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}.formrow{margin:17px 0}.formrow>label{display:block;font-weight:800;margin-bottom:8px}.select,.field{width:100%;border:1px solid #cbd7e8;background:#fff;border-radius:13px;padding:12px 13px;color:var(--ink);outline-color:var(--blue)}.settingsRow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.settingsRow>*{flex:1;min-width:145px}.btn{border:0;border-radius:14px;padding:13px 19px;font-weight:850;transition:transform .12s,background .12s}.btn:active{transform:scale(.98)}.primary{background:var(--blue);color:white}.secondary{background:#ecf1fa;color:#31466d}.soft{background:#fff;border:1px solid var(--line);color:#435571}.success{background:var(--green);color:#fff}.warn{background:var(--amberbg);color:#985515}.btn.big{padding:17px 23px;font-size:18px}.btnrow{display:flex;gap:10px;flex-wrap:wrap}.btnrow>.btn{flex:1}.feature{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #eef1f7}.feature:last-child{border:0}.feature .ico{font-size:25px}.pill{display:inline-flex;align-items:center;background:#edf2ff;color:#4668c2;border-radius:999px;font-size:13px;font-weight:850;padding:6px 11px}.hero{background:linear-gradient(120deg,#fff,#f0f5ff);border:1px solid #e3e9fb;border-radius:20px;padding:19px}.statline{display:flex;justify-content:space-between;gap:8px;align-items:center}.progress{height:11px;background:#e9eef9;border-radius:999px;margin:12px 0 2px;overflow:hidden}.progress>div{height:100%;width:0;background:linear-gradient(90deg,#6a91f5,#70c1cb);transition:width .2s}.prompt{text-align:center;padding:20px 5px}.prompt .ear{font-size:63px;margin:8px 0}.prompt h2{margin:5px 0 10px;font-size:25px}.prompt p{color:var(--muted);margin:0}.preview{font-size:clamp(20px,4vw,32px);font-weight:800;line-height:1.8;word-break:keep-all;background:#f1f5ff;border:1px dashed #b9c9f0;border-radius:18px;padding:20px;margin:15px 0;text-align:center}.audioControls{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:18px 0}.audioControls .btn{min-width:126px}.toolrow{display:flex;gap:9px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:11px}.toggle{display:flex;background:#f1f4fa;border-radius:14px;padding:4px;gap:4px}.toggle button{border:0;background:transparent;color:#66758e;font-weight:800;border-radius:11px;padding:10px 14px}.toggle button.active{background:#fff;color:#3861c3;box-shadow:0 2px 8px #dfe6f3}.paper{position:relative;border-radius:18px;border:2px solid #d1dcf0;overflow:hidden;background:repeating-linear-gradient(to bottom,#fff 0px,#fff 70px,#dce9fa 71px,#fff 73px);height:300px;touch-action:none;user-select:none}.paper canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
@@ -612,7 +612,7 @@ body.cyber #writeArea :is(#checkRow,#gradeActions,#nextActions,#handBatchBar>.bt
 <body>
 <div class="cy-writing-watermark" aria-hidden="true"><div class="cy-writing-logo"></div><span class="cy-writing-caption">DICTATION TRAINING · STUDY &amp; PLAY</span></div>
 <div class="wrap">
-<header><div class="brand"><div class="logo" aria-hidden="true">✍️</div><div><h1><span class="cy-original-title">똑똑 받아쓰기</span><span class="cy-neon-title">C<span class="cy-bad">Y</span>BER WRITING <small>v3.0.1</small></span></h1><p>듣고 · 직접 쓰고 · 오래 기억해요</p></div></div>
+<header><div class="brand"><div class="logo" aria-hidden="true">✍️</div><div><h1><span class="cy-original-title">똑똑 받아쓰기</span><span class="cy-neon-title">C<span class="cy-bad">Y</span>BER WRITING <small>v3.0.2</small></span></h1><p>듣고 · 직접 쓰고 · 오래 기억해요</p></div></div>
 <div class="headerRight"><details id="appOptions"><summary>설정</summary><div class="appOptionsBody"><div class="ocrCompact" aria-label="손글씨 OCR 설정"><input id="geminiKey" class="field ocrKey" type="password" placeholder="Google API 키" autocomplete="off" spellcheck="false" aria-label="Google Gemini API 키" title="개인용 API 키. 저장되지 않으며 손글씨 이미지/PDF가 Google로 전송될 수 있습니다."><label class="ocrSwitch" title="시험 종료 시 손글씨 답안을 한 번에 OCR 인식하고 채점"><input type="checkbox" id="ocrToggle"><span>자동채점</span></label></div>
 <button id="cyberSwitch" type="button" aria-pressed="false" title="CYBER WRITING UI 켜기"><span class="cy-switch-symbol" aria-hidden="true">◢</span><span class="cy-switch-label">CYBER UI</span></button></div></details><nav class="tabnav" aria-label="메뉴"><button id="tabHome" class="active">📖 학습</button><button id="tabRecord">📊 기록</button><button id="tabParent">⚙️ 보호자</button></nav></div></header>
 <main>
@@ -697,6 +697,7 @@ body.cyber #writeArea :is(#checkRow,#gradeActions,#nextActions,#handBatchBar>.bt
 <section id="recordView" class="hidden"><article class="card"><h2 class="sectionTitle">📊 나의 학습 기록</h2><p class="muted small">처음 푼 답을 기준으로 기록하며, 오답을 다시 맞혔다고 해서 바로 익힌 것으로 처리하지 않아요.</p><div class="miniStats"><div class="mini"><b id="recordTotal">0</b><span>총 연습 문제</span></div><div class="mini"><b id="recordRate">-</b><span>첫 시도 정답률</span></div><div class="mini"><b id="recordDue">0</b><span>복습할 문장</span></div></div><details class="uiFold"><summary>🎮 글자 잡기 게임 기록</summary><div class="uiFoldBody" id="gameHistory"></div></details><h3>최근 학습일</h3><div id="dayHistory" class="list"></div><details class="uiFold topMargin"><summary>🔎 자주 틀린 맞춤법 · 개인별 분석</summary><div id="weaknessHistory" class="uiFoldBody"></div></details><h3 class="topMargin">복습 대기 문장</h3><div id="dueHistory" class="list"></div></article></section>
 <section id="parentView" class="hidden"><div class="grid2"><article class="card"><h2 class="sectionTitle">📂 학교 문제 불러오기</h2><p class="small muted">PDF·Word·Excel·텍스트 파일을 불러온 뒤 원문과 비교해 저장하세요.</p>
    <details class="uiFold"><summary>파일 형식 · 인식 안내</summary><div class="uiFoldBody"><p class="small muted">PDF·TXT·CSV·DOCX·XLSX·HWPX에서 다양한 급수·단계·단원·병렬 표와 문제 수를 분석합니다. 일반 PDF는 글자를 추출하고 스캔본은 API 키가 있을 때 Gemini로 인식합니다. 인식 결과는 반드시 원본과 대조하세요. 구형 HWP·단독 사진은 아직 지원하지 않습니다.</p></div></details>
+   <details class="uiFold"><summary>국립국어원 사전 연결</summary><div class="uiFoldBody"><label for="dictionaryKey">한국어기초사전 인증키</label><input class="field" id="dictionaryKey" type="password" autocomplete="off"><p class="small">키를 입력하면 문제를 저장할 때 낱말을 사전에서 찾아요. 키는 이번 실행 동안만 사용해요.</p><button type="button" class="btn soft" id="lookupExisting">저장한 문제도 조회</button><p id="lookupStatus" role="status" class="small"></p></div></details>
    <div class="formrow"><label for="importName">문제 묶음 이름</label><input id="importName" class="field" placeholder="예: 우리 학교 2급, 이번 주 시험"></div>
    <div class="btnrow"><button id="importBtn" class="btn secondary" type="button">📄 파일 선택 (PDF 포함)</button><input id="importInput" type="file" accept=".txt,.csv,.tsv,.docx,.xlsx,.hwpx,.pdf,.hwp,.jpg,.jpeg,.png,application/pdf" class="hidden"></div>
    <details class="uiFold"><summary>⚙️ PDF 인식 방식 (기본 자동)</summary><div class="uiFoldBody">   <div class="formrow"><label for="pdfImportMode">PDF 가져오기 방식</label><select id="pdfImportMode" class="select"><option value="auto">자동 · PDF 글자 먼저 읽기, 스캔본은 AI 인식</option><option value="ai">Google AI 문서 인식 · 스캔/복잡한 표에 권장</option><option value="text">PDF 안의 글자만 읽기 · API 사용 안 함</option></select><p class="small muted">일반 PDF의 직접 글자 추출에는 PDF.js를 인터넷으로 처음 불러옵니다. AI 모드는 상단 설정에 Google API 키가 필요하며 PDF 내용이 Google로 전송되고 요금이 발생할 수 있습니다. 2열 표·칸글씨는 AI 모드가 더 잘 해석할 수 있지만 결과를 반드시 검수해야 합니다.</p></div>
@@ -720,7 +721,7 @@ body.cyber #writeArea :is(#checkRow,#gradeActions,#nextActions,#handBatchBar>.bt
 </div></details>
 <details class="uiFold"><summary>👨‍👩‍👧 학생 계정 관리</summary><div class="uiFoldBody"><div class="formrow"><label for="newProfile">아이별 기록 구분하기</label><div class="settingsRow"><input class="field" id="newProfile" maxlength="20" placeholder="예: 첫째"><button id="addProfile" class="btn secondary">추가</button></div></div><button id="deleteProfile" class="btn warn">현재 학생 기록 초기화</button></div></details></article>
 <article class="card"><h2 class="sectionTitle">⚙️ 기타 설정</h2><details class="uiFold"><summary>🔊 음성 설정</summary><div class="uiFoldBody"><div class="formrow"><label for="voiceSelect">한국어 목소리 선택</label><div class="voiceRow"><select id="voiceSelect" class="select" aria-describedby="voiceHelp"><option value="auto">자동 선택 (기기 기본 한국어)</option></select><button id="refreshVoices" class="btn soft" type="button">↻ 목록 새로고침</button></div><p id="voiceHelp" class="voiceHelp" role="status">기기에 사용 가능한 한국어 목소리를 불러옵니다.</p></div><div class="formrow"><label for="voiceRate">읽기 속도 <span id="voiceRateText">0.95배</span></label><input id="voiceRate" type="range" min="0.8" max="1.15" step="0.05" style="width:100%"></div><button id="sampleVoice" class="btn secondary">🔊 선택한 목소리 들어보기</button><p class="notice">어눌하게 들리면 다른 한국어 목소리를 선택하고 0.95~1.0배로 시험해 보세요. 고품질 목소리 추가는 기기 설정에서 할 수 있으며, 이 앱에서 사용 가능한지는 브라우저에 따라 다릅니다.</p></div></details><details class="uiFold"><summary>🔌 Google OCR 연결 확인</summary><div class="uiFoldBody"><p class="small muted">시험 전에 Gemini 3.5 Flash-Lite에 연결할 수 있는지 확인합니다. 실제 손글씨는 전송하지 않으며, 버튼을 누를 때 소량의 API 요청 1회가 발생합니다.</p><button type="button" id="handOcrConnTestParent" class="btn soft">🔌 Google OCR 연결 테스트</button><div id="handOcrConnStatusParent" class="small muted topMargin" role="status" aria-live="polite"></div></div></details><details class="uiFold"><summary>📝 키보드 채점 설정</summary><div class="uiFoldBody"><div class="formrow"><label><input type="checkbox" id="punctuation"> 마지막 문장부호까지 채점하기 (키보드)</label></div></div></details><details class="uiFold"><summary>💾 백업 · 복원</summary><div class="uiFoldBody"><p class="small muted">브라우저 데이터가 지워지거나 다른 태블릿을 쓰면 학습 기록이 사라질 수 있습니다.</p><div class="btnrow"><button id="backupBtn" class="btn secondary">⬇️ JSON 백업</button><button id="restoreBtn" class="btn secondary">⬆️ 백업 복원</button><input id="restoreInput" type="file" accept="application/json,.json" class="hidden"></div></div></details><p id="parentStatus" class="small muted" role="status"></p></article></div></section>
-</main><footer>Writing Test v3.0.1</footer>
+</main><footer>Writing Test v3.0.2</footer>
 </div>
 <script>
 /*!
@@ -908,8 +909,8 @@ const EXTRA_TIPS=[
 ];
 function learnTips(sentence,provided=''){
  const out=[];if(provided&&provided.trim())out.push({id:'custom',tag:'학교 학습 포인트',tip:provided.trim()});
- for(const [part,tag,tip] of EXTRA_TIPS)if(sentence.includes(part))out.push({id:'word:'+part,tag,tip});
  for(const hint of spacingStudyTips(sentence))out.push(hint);
+ for(const [part,tag,tip] of EXTRA_TIPS)if(sentence.includes(part))out.push({id:'word:'+part,tag,tip});
  const traps=spellingTipMatches(sentence);
  out.push(...traps);
  // Avoid repeating the same concept when an exact contrast has its own tip.
@@ -927,6 +928,10 @@ function learnTips(sentence,provided=''){
   if(rule.id==='wen'&&linked.has('함정 구별 · 웬 / 왠'))continue;
   if(rule.id==='day'&&linked.has('함정 구별 · 며칠 / 몇일'))continue;
   out.push({id:rule.id,tag:rule.tag,tip:rule.tip});
+ }
+ if(!out.some(t=>t.tag==='띄어쓰기'||t.tag==='조사 붙여 쓰기')){
+  const words=sentence.trim().split(/\s+/);
+  if(words.length>1)out.push({id:'referenceGap',tag:'문장 띄어쓰기',tip:'이 문장은 ‘'+words.join(' / ')+'’로 나누어 읽어요. / 자리에 한 칸을 비워요.'});
  }
  if(!out.length)out.push({id:'general',tag:'기본 연습 방법',tip:'문장을 한 번 듣고, 정답을 보지 않은 채 다시 써 보세요. 틀린 낱말은 글자를 천천히 확인하고 잠시 후 다시 시험을 봐요.'});
  return out.filter((t,i)=>out.findIndex(v=>v.tip===t.tip)===i).slice(0,6);
@@ -965,9 +970,28 @@ function errorFormPositions(value,form){
  }
  return out;
 }
-const SPACE_UNITS=/^(?:켤레|마리|그루|자루|개|명|번|권|장|잔|살|병|벌|채|대|송이|포기)(?:씩|만|도|을|를|이|가|입니다|이에요)?[.!?]?$/;
+const SPACE_UNITS=/^(?:켤레|마리|그루|자루|통|개|명|번|권|장|잔|살|병|벌|채|대|송이|포기)(?:씩|만|도|을|를|이|가|입니다|이에요)?[.!?]?$/;
 const NUMBER_WORD=/^(?:한|두|세|네|몇|다섯|여섯|일곱|여덟|아홉|열|스무)$/;
+// Examples checked against the school packs and NIKL's spacing guidance.
+const SCHOOL_BOUNDARIES=[
+ [/^(?:귀|귀를)$/, /^기울/, '‘귀를 기울여’에서 ‘를’을 빼도 ‘귀’ 뒤는 띄어요.'],
+ [/^게으름$/, /^피우|^피워/, '‘게으름을 피우다’에서 ‘을’을 빼도 두 낱말은 띄어요.'],
+ [/^(?:또박또박|둥둥|보글보글|자세히|몰래|깨끗이|덩달아|아무리|뚫어지게|빨갛게|맛있게|끝내주게|잘)$/, /^(?:말|떠|끓|쓴|쓰|맷돌|깎|신나|찾|쳐다|익|드|맛있|달라붙)/, '앞말은 어떻게 하는지 알려 줘요. 뒤에 오는 말과 띄어요.'],
+ [/^(?:내|새하얀|알맞은|필요한)$/, /^(?:책|우유|크기|친구)/, '꾸며 주는 말과 그 뒤의 이름을 띄어요.'],
+ [/^옛날$/, /^옛적/, '‘옛날’과 ‘옛적’은 각각 한 낱말이에요.'],
+ [/^일$/, /^학년/, '학년을 나타낼 때 ‘일 학년’처럼 띄어요.'],
+ [/^가라앉고$/, /^말았/, '‘-고 말다’에서 ‘말다’는 띄어요.'],
+ [/^잃어버리는$/, /^바람에/, '까닭을 나타내는 ‘바람에’는 앞말과 띄어요.'],
+ [/^(?:갈|할|볼|쓸|될|먹을)$/, /^수(?:가|는|도|를)?$/, '할 수 있는지를 말할 때 ‘수’ 앞을 띄어요.'],
+ [/^수$/, /^(?:있|없)/, '‘수’는 따로 쓰는 말이에요. 뒤의 ‘있다’나 ‘없다’와도 띄어요.']
+];
 function boundaryReason(left,right,glued){
+ if(!glued){
+  const rule=SCHOOL_BOUNDARIES.find(([a,b])=>a.test(left)&&b.test(right));
+  if(rule)return rule[2];
+  const particle=left.match(STUDY_PARTICLES);
+  if(particle&&STUDY_NOUNS.has(particle[1]))return '‘'+particle[2]+'’는 ‘'+particle[1]+'’에 붙이고 다음 낱말은 띄어요.';
+ }
  if(!glued&&NUMBER_WORD.test(left)&&SPACE_UNITS.test(right))return '수를 말한 다음, 세는 말 앞을 한 칸 띄워요.';
  if(glued&&/^씩/.test(right))return '나누는 수를 알려 주는 ‘씩’은 앞말에 붙여요.';
  if(glued&&/^(?:마다|부터|까지|에게|한테|에서|처럼|보다|만큼|대로|뿐|으로|만|도|은|는|이|가|을|를|에)$/.test(right))return '여기서는 앞말에 붙는 조사예요.';
@@ -978,7 +1002,7 @@ function boundaryReason(left,right,glued){
 }
 // Recognize complete noun + particle combinations so ordinary endings such as
 // the last syllable of ‘도토리’ do not become spurious grammar tips.
-const STUDY_NOUNS=new Set('다람쥐 도토리 친구 선생님 동생 형 누나 언니 오빠 엄마 아빠 할머니 할아버지 우리 나 너 학생 아이 사람 강아지 고양이 토끼 새 나무 꽃 씨앗 열매 사과 배 바나나 과일 물 밥 책 공책 연필 지우개 가방 신발 학교 교실 운동장 놀이터 공원 도서관 집 마을 바다 산 숲 길 버스 자동차 그네 동물 병아리 병원 우산 눈 비 바람 햇빛 달 별 해 하늘 손 발 이름 문제 그림 노래 이야기 오늘 내일 아침 저녁'.split(' '));
+const STUDY_NOUNS=new Set('계곡 얼음 귀 땅 불빛 길이 감기 머리 된장찌개 꿈 저녁 소금 바닷물 맷돌 목소리 크기 꽃향기 낮잠 문어 그네 종이 다람쥐 도토리 친구 선생님 동생 형 누나 언니 오빠 엄마 아빠 할머니 할아버지 우리 나 너 학생 아이 사람 강아지 고양이 토끼 새 나무 꽃 씨앗 열매 사과 배 바나나 과일 물 밥 책 공책 연필 지우개 가방 신발 학교 교실 운동장 놀이터 공원 도서관 집 마을 바다 산 숲 길 버스 자동차 그네 동물 병아리 병원 우산 눈 비 바람 햇빛 달 별 해 하늘 손 발 이름 문제 그림 노래 이야기 오늘 내일 아침 저녁'.split(' '));
 const STUDY_PARTICLES=/^(.*?)(에게서|에게도|에게만|한테서|한테만|에서도|으로도|에게|한테|에서|까지|부터|처럼|보다|으로|만큼|대로|마다|은|는|이|가|을|를|에|로|와|과|도|만)$/;
 function spacingStudyTips(sentence){
  const result=[];
@@ -994,7 +1018,7 @@ function spacingStudyTips(sentence){
   if(particle&&STUDY_NOUNS.has(particle[1]))examples.add(particle[1]+' + '+particle[2]+' → '+bare);
   if(bare.length>1&&bare.endsWith('씩'))result.push({id:'join:씩',tag:'붙여 쓰기',tip:'‘'+bare+'’에서 ‘씩’은 앞말에 붙여요.'});
  }
- if(examples.size)result.push({id:'join:particle',tag:'조사 붙여 쓰기',tip:[...examples].slice(0,3).join(', ')+'. 조사는 바로 앞말에 붙여 써요.'});
+ if(examples.size)result.unshift({id:'join:particle',tag:'조사 붙여 쓰기',tip:[...examples].slice(0,3).join(', ')+'. 조사는 바로 앞말에 붙여 써요.'});
  return result;
 }
 function spacingErrors(expected,actual){
@@ -1296,6 +1320,7 @@ function trickySpaces(sentence){
  for(const pattern of patterns)for(const hit of sentence.matchAll(pattern)){
   for(let i=0;i<hit[0].length;i++)if(hit[0][i]===' ')positions.add(hit.index+i);
  }
+ if(!positions.size)for(const gap of sentence.matchAll(/(?<=\S) (?=\S)/g))positions.add(gap.index);
  return positions;
 }
 const traceDrawings=new Map();
@@ -1463,6 +1488,7 @@ function drawSheet(){
      const tips=old.length?old:learnTips(sentence,item[1]);
      panel.textContent=(old.length?'지난번에 쓴 답: '+last+' · ':'💡 ')+tips.slice(0,2).map(t=>(t.contrast?t.contrast+' · ':'')+t.tip.trim()).join(' ');
     }
+    if(opening&&!panel.dataset.dictionary){appendDictionarySources(panel,sentence);panel.dataset.dictionary='1'}
     panel.classList.toggle('hidden',!opening);sentenceNode.setAttribute('aria-expanded',String(opening));
    });
   }
@@ -1527,9 +1553,15 @@ $('sheetPrint').addEventListener('click',()=>{
   list.append(line);
  }
  page.replaceChildren(title,list);
- document.body.classList.add('printingSentences');
- if(window.AndroidApp?.printWebView)window.AndroidApp.printWebView(title.textContent,false);
- else window.print();
+ const css='@page{size:A4 portrait;margin:12mm}*{box-sizing:border-box}html,body{margin:0;background:white;color:#172233}main{padding:5mm;font:15pt/1.55 sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}h1{font-size:18pt;margin:0 0 4mm}ol{margin:0;padding-left:2em}li{padding:2mm 0;border-bottom:1px solid #ccd1d7;break-inside:avoid;overflow-wrap:anywhere;white-space:pre-wrap}mark{background:#ffe66d}.printSpace{position:relative}.printSpace::after{content:"∨";position:absolute;top:-.65em;left:50%;transform:translateX(-50%);color:#c52828;font-size:.65em}p{font:10pt/1.4 sans-serif;margin:1mm 0}';
+ const printable='<!doctype html><html lang="ko"><meta charset="utf-8"><title>받아쓰기</title><style>'+css+'</style><main>'+page.innerHTML+'</main></html>';
+ if(window.AndroidApp?.printWorksheet){window.AndroidApp.printWorksheet(printable,title.textContent);return}
+ let frame=$('worksheetFrame');
+ if(frame)frame.remove();
+ frame=document.createElement('iframe');frame.id='worksheetFrame';frame.title='인쇄용 학습지';
+ frame.style.cssText='position:fixed;left:-300vw;top:0;width:210mm;height:297mm;border:0';
+ frame.onload=()=>{frame.contentWindow.focus();frame.contentWindow.print()};
+ frame.srcdoc=printable;document.body.append(frame);
 });
 window.addEventListener('afterprint',()=>document.body.classList.remove('printingSentences'));
 $('openSheet').addEventListener('click',()=>openSentenceSheet('read'));
@@ -1911,7 +1943,7 @@ function renderRecord(){const hs=db.history.filter(x=>x.profile===db.profile&&!x
   if(st&&st.due<=now)allDue.push({item,bank:'custom',s:st});
  }}$('recordDue').textContent=allDue.length;let byDay={};for(const x of hs){if(!byDay[x.day])byDay[x.day]=[0,0];byDay[x.day][0]++;if(x.ok)byDay[x.day][1]++}let el=$('dayHistory');el.replaceChildren();let days=Object.keys(byDay).sort().reverse().slice(0,14);if(!days.length)el.textContent='아직 학습 기록이 없어요.';for(let day of days){let [n,c]=byDay[day],r=document.createElement('div');r.className='listitem';r.textContent=day+' · '+n+'문제 중 '+c+'문제 정답';el.append(r)}renderWeaknessRecord();let due=$('dueHistory');due.replaceChildren();if(!allDue.length)due.textContent='오늘 복습할 문장이 없어요.';for(let {item,bank,s} of allDue.slice(0,40)){let r=document.createElement('div');r.className='listitem';let left=document.createElement('span');left.className='sentence';left.textContent=item[0];let right=document.createElement('span');right.className='statusText';right.textContent=s.lastResult==='wrong'?'오답 복습':'기억 확인';r.append(left,right);due.append(r)}}
 function renderParent(){renderPackOptions();$('customText').value=db.custom.map(x=>x[0]+(x[1]?' | '+x[1]:'')).join('\n');refreshVoiceChoices();$('voiceRate').value=Math.max(.8,Math.min(1.15,Number(db.settings.rate)||.95));$('voiceRateText').textContent=$('voiceRate').value+'배';$('punctuation').checked=!!db.settings.punctuation;setStatus('')}
-function saveCustom(){let lines=$('customText').value.split(/\r?\n/),out=[];let seen=new Set();for(let line of lines){line=line.trim();if(!line)continue;let idx=line.indexOf('|'),sentence=(idx>=0?line.slice(0,idx):line).trim(),hint=(idx>=0?line.slice(idx+1):'').trim();if(!sentence||seen.has(sentence))continue;seen.add(sentence);out.push([sentence,hint])}db.custom=out;db.settings.bank='custom';db.settings.pack='manual';persist();renderPackOptions();setStatus('✅ 문장 '+out.length+'개를 저장했습니다.');refreshHome()}
+function saveCustom(){let lines=$('customText').value.split(/\r?\n/),out=[];let seen=new Set();for(let line of lines){line=line.trim();if(!line)continue;let idx=line.indexOf('|'),sentence=(idx>=0?line.slice(0,idx):line).trim(),hint=(idx>=0?line.slice(idx+1):'').trim();if(!sentence||seen.has(sentence))continue;seen.add(sentence);out.push([sentence,hint])}db.custom=out;enrichDictionary(out);db.settings.bank='custom';db.settings.pack='manual';persist();renderPackOptions();setStatus('✅ 문장 '+out.length+'개를 저장했습니다.');refreshHome()}
 function download(name,body){
  if(window.AndroidApp&&typeof window.AndroidApp.saveBase64File==='function'){
   const reader=new FileReader();
@@ -2269,9 +2301,72 @@ async function importFile(f){
    status.textContent='📑 '+groups.length+'묶음 · '+count+'문제 자동 추출. '+pendingAudit.warnings.length+'건의 검토 알림이 있습니다. 원본 추출 내용과 대조하고 확인란에 표시해야 저장됩니다.';
  }catch(err){pendingAudit=null;releasePdfOriginal();status.textContent='⚠️ '+err.message}
 }
+function dictionaryWords(sentence){
+ const words=new Set();
+ for(const match of sentence.matchAll(/[가-힣]+/g)){
+  const word=match[0],particle=word.match(STUDY_PARTICLES);
+  if(/^기울(?:여|이)/.test(word))words.add('기울이다');
+  else if(particle&&STUDY_NOUNS.has(particle[1]))words.add(particle[1]);
+  else if(word.length>1||STUDY_NOUNS.has(word))words.add(word);
+ }
+ return [...words];
+}
+function appendDictionarySources(panel,sentence){
+ for(const word of dictionaryWords(sentence)){
+  const entry=db.dictionaryEntries?.[word];
+  if(!entry||!/^https:\/\/krdict\.korean\.go\.kr\//.test(entry.link))continue;
+  const note=document.createElement('p');
+  note.textContent='한국어기초사전 · '+word+(entry.definition?' — '+entry.definition:'');
+  panel.append(note);
+ }
+}
+let dictionaryRequest=0,lookupQueue=Promise.resolve();
+function enrichDictionary(items){
+ const key=$('dictionaryKey').value.trim();
+ if(!key)return;
+ const status=$('lookupStatus');
+ if(!/^[a-f0-9]{32}$/i.test(key)){status.textContent='32자리 한국어기초사전 인증키를 확인해 주세요.';return}
+ const words=new Set(items.flatMap(item=>dictionaryWords(item[0])));
+ lookupQueue=lookupQueue.then(async()=>{
+  let added=0,checked=0;
+  for(const word of words){
+   if(db.dictionaryEntries?.[word])continue;
+   status.textContent='사전 조회 중 · '+word;
+   const params=new URLSearchParams({key,q:word,part:'word',method:'exact',num:'10'});
+   let xml;
+   if(window.AndroidApp?.dictionarySearch){
+    xml=await new Promise((resolve,reject)=>{
+     const requestId=String(++dictionaryRequest);
+     const timer=setTimeout(()=>{delete window.receiveDictionary;reject(Error())},20000);
+     window.receiveDictionary=(id,value)=>{if(id!==requestId)return;clearTimeout(timer);delete window.receiveDictionary;resolve(value)};
+     window.AndroidApp.dictionarySearch(key,word,requestId);
+    });
+   }else{
+    const response=await fetch('https://krdict.korean.go.kr/api/search?'+params,{signal:AbortSignal.timeout(15000)});
+    if(!response.ok)throw Error();xml=await response.text();
+   }
+   const doc=new DOMParser().parseFromString(xml,'application/xml');
+   if(!doc.querySelector('channel')||doc.querySelector('error,parsererror'))throw Error();
+   const hits=[...doc.querySelectorAll('item')].filter(item=>item.querySelector('word')?.textContent===word);
+   checked++;
+   if(!hits.length)continue;
+   const link=hits[0].querySelector('link')?.textContent?.replace(/^http:/,'https:');
+   if(!link||!/^https:\/\/krdict\.korean\.go\.kr\//.test(link))continue;
+   const meanings=hits.flatMap(h=>[...h.querySelectorAll('definition')]);
+   (db.dictionaryEntries??={})[word]={link,definition:meanings.length===1?meanings[0].textContent:''};
+   added++;
+  }
+  persist();status.textContent='조회 완료 · '+checked+'개 낱말 확인, '+added+'개 새 자료 저장';
+ }).catch(()=>{persist();status.textContent='사전 조회가 중단됐어요. 연결과 인증키를 확인한 뒤 다시 조회해 주세요.'});
+}
+$('lookupExisting').addEventListener('click',()=>{
+ if(!$('dictionaryKey').value.trim()){$('dictionaryKey').focus();return}
+ enrichDictionary([...Object.values(SCHOOL_SAMPLE).flat().map(s=>[s]),...db.custom,...db.packs.flatMap(p=>p.items)]);
+});
 function commitImport(){
  if(!pendingImport)return;syncImportEditor();if(!$('importVerify').checked){alert('원본 추출 내용과 모든 문제를 비교한 뒤 검수 확인란을 선택해 주세요.');$('importSourceReview').open=true;$('importVerify').focus();return}const valid=pendingImport.filter(g=>g.items.length&&g.name.trim());
  if(valid.length!==pendingImport.length){alert('문장이 없는 묶음이 있습니다. 내용을 입력하거나 해당 묶음을 삭제해 주세요.');return}
+ enrichDictionary(valid.flatMap(g=>g.items));
  let count=0;for(const g of valid){let id='pack-'+Date.now().toString(36)+'-'+(count++);db.packs.push({id,name:g.name,items:g.items})}
  db.settings.bank='custom';db.settings.pack=db.packs[db.packs.length-1].id;db.settings.mode='exam';db.settings.order='sequential';db.settings.count='all';
  pendingImport=null;pendingAudit=null;resetImportVerification();releasePdfOriginal();$('importSourceText').textContent='';$('importAuditStatus').textContent='';$('importPreview').textContent='';$('importGroupText').value='';$('importGroupName').value='';$('importGroupSelect').replaceChildren();$('saveImport').classList.add('hidden');$('importPreview').classList.add('hidden');$('importEditor').classList.add('hidden');

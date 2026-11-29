@@ -129,7 +129,10 @@ class MainActivity : AppCompatActivity() {
         super.onPause()
     }
 
+    private val printViews = mutableSetOf<WebView>()
+
     override fun onDestroy() {
+        printViews.forEach { it.destroy() }; printViews.clear()
         pendingTts = null
         nativeTts?.stop()
         nativeTts?.shutdown()
@@ -470,6 +473,64 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun dictionarySearch(key: String, word: String, requestId: String) {
+            lifecycleScope.launch {
+                val result = withContext(Dispatchers.IO) {
+                    if (!key.matches(Regex("[0-9A-Fa-f]{32}")) || !word.matches(Regex("[가-힣]{1,80}"))) return@withContext ""
+                    val url = Uri.parse("https://krdict.korean.go.kr/api/search").buildUpon()
+                        .appendQueryParameter("key", key).appendQueryParameter("q", word)
+                        .appendQueryParameter("part", "word").appendQueryParameter("num", "10").build()
+                    val connection = java.net.URL(url.toString()).openConnection() as javax.net.ssl.HttpsURLConnection
+                    try {
+                        connection.connectTimeout = 6000
+                        connection.readTimeout = 8000
+                        connection.instanceFollowRedirects = false
+                        connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+                    } catch (_: Exception) { "" } finally { connection.disconnect() }
+                }
+                val id = org.json.JSONObject.quote(requestId)
+                val xml = org.json.JSONObject.quote(result)
+                binding.webView.evaluateJavascript("window.receiveDictionary?.($id,$xml)", null)
+            }
+        }
+
+        @JavascriptInterface
+        fun printWorksheet(html: String, title: String) {
+            runOnUiThread {
+                val view = WebView(this@MainActivity)
+                printViews.add(view)
+                view.settings.blockNetworkLoads = true
+                view.settings.allowFileAccess = false
+                view.settings.allowContentAccess = false
+                view.webViewClient = object : android.webkit.WebViewClient() {
+                    override fun onPageFinished(loaded: WebView, url: String) {
+                        loaded.webViewClient = android.webkit.WebViewClient()
+                        try {
+                            val manager = getSystemService(Context.PRINT_SERVICE) as PrintManager
+                            val job = manager.print(title, loaded.createPrintDocumentAdapter(title),
+                                PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4)
+                                    .setColorMode(PrintAttributes.COLOR_MODE_COLOR).build())
+                            val handler = Handler(Looper.getMainLooper())
+                            handler.postDelayed(object : Runnable {
+                                override fun run() {
+                                    if (loaded !in printViews) return
+                                    if (job.isCompleted || job.isCancelled || job.isFailed) {
+                                        printViews.remove(loaded)
+                                        loaded.destroy()
+                                    } else handler.postDelayed(this, 2000)
+                                }
+                            }, 2000)
+                        } catch (_: Exception) {
+                            printViews.remove(loaded); loaded.destroy()
+                            toast("인쇄 화면을 열 수 없어요.")
+                        }
+                    }
+                }
+                view.loadDataWithBaseURL(null, html, "text/html", "UTF-8", null)
+            }
+        }
+
+        @JavascriptInterface
         fun printWebView(jobName: String?, landscape: Boolean) {
             runOnUiThread {
                 try {
@@ -506,3 +567,4 @@ class MainActivity : AppCompatActivity() {
         return cleaned.ifBlank { "Writing_Test_${UUID.randomUUID()}.png" }
     }
 }
+
